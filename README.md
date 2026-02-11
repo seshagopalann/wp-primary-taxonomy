@@ -31,3 +31,18 @@ This section will describe each milestones for this project and how much time ea
 6. Run visual regression test on the plugin by adding new post types and query them with primary category - 1.0
 7. Document about the plugin - 0.5
    Overall time spent - 6 hrs
+
+---
+
+## 📋 Repository Migration Notice
+
+**This repository was migrated from a previous GitHub account (`seshuen`) after losing access to that account.**
+
+- ✅ **Original commit history has been fully preserved**
+- ✅ **All branches, tags, and timestamps remain intact**
+- ✅ **Commit authorship and dates are unchanged**
+
+The migration was performed to maintain continuity of my work and ensure accessibility for future development.
+
+---
+
